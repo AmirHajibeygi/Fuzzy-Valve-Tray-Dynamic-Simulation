@@ -1,5 +1,10 @@
 # Fuzzy Dynamic Simulation of a Distillation Valve Tray
 
+**PROCESS MODELING · DISTILLATION**  
+[Research portfolio](https://github.com/AmirHajibeygi) · [All projects](https://github.com/AmirHajibeygi?tab=repositories)
+
+---
+
 > **Python setup:** Install the project dependencies with `python -m pip install -r requirements.txt`. Versions are unpinned; see the setup and limitations below for external software and configuration.
 
 This project implements a rule-based dynamic simulator for one valve tray in a distillation column. It uses a cascade of eleven coupled fuzzy inference systems to model selected hydraulic, thermal, and physical-property behaviors. The supplied Python program simulates three representative tray-slope positions and forms a weighted aggregate of their outputs.
