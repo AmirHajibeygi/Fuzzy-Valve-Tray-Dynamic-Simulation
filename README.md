@@ -2,6 +2,12 @@
 
 This project implements a rule-based dynamic simulator for one valve tray in a distillation column. It uses a cascade of eleven coupled fuzzy inference systems to model selected hydraulic, thermal, and physical-property behaviors. The supplied Python program simulates three representative tray-slope positions and forms a weighted aggregate of their outputs.
 
+## Animated valve-tray schematic
+
+![Animated schematic of vapor and liquid flow on a valve tray](figures/valve_tray_animation.gif)
+
+Vapor rises through the valve caps and contacts liquid flowing across the tray; liquid enters and leaves through the downcomers. This animation is a **conceptual illustration** from the project presentation, not a live visualization or a quantitative output of the Python simulation.
+
 ## Model overview
 
 The fuzzy subsystems cover:
