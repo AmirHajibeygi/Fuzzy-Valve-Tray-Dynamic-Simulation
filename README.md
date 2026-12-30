@@ -5,6 +5,28 @@
 
 ---
 
+<div align="center">
+
+<img src="figures/valve_tray_animation.gif" alt="Conceptual animation of flow across a valve tray; it is not simulation output." width="680">
+
+<sub>Conceptual animation of flow across a valve tray; it is not simulation output.</sub>
+
+</div>
+
+## Project at a glance
+
+| | |
+| --- | --- |
+| **Problem** | How can the dynamic hydraulic and physical-property behavior of a valve tray be represented? |
+| **Method** | Cascade fuzzy inference systems across representative tray positions and aggregate their outputs. |
+| **Result and scope** | The supplied example plots show modeled transient responses; they are not experimental validation. |
+
+**Contents:** [Animated valve-tray schematic](#animated-valve-tray-schematic) · [Model overview](#model-overview) · [Example results](#example-results) · [Repository contents](#repository-contents) · [Requirements](#requirements) · [Configuration and interpretation](#configuration-and-interpretation) · [Project contributors](#project-contributors) · [Verification](#verification)
+
+**Related projects:** [distillation optimization and control](https://github.com/AmirHajibeygi/Cuckoo-Optimization-Neural-Distillation-Control)
+
+---
+
 > **Python setup:** Install the project dependencies with `python -m pip install -r requirements.txt`. Versions are unpinned; see the setup and limitations below for external software and configuration.
 
 This project implements a rule-based dynamic simulator for one valve tray in a distillation column. It uses a cascade of eleven coupled fuzzy inference systems to model selected hydraulic, thermal, and physical-property behaviors. The supplied Python program simulates three representative tray-slope positions and forms a weighted aggregate of their outputs.
